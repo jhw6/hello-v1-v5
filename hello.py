@@ -3,7 +3,7 @@
 
 def say_hello(name):
     """向指定的人说你好"""
-    return f"你好，{name}！欢迎使用 Git + GiteeV1！"
+    return f"你好，{name}！欢迎使用 Git + GiteeV2！"
 
 if __name__ == "__main__":
     # 主程序入口
